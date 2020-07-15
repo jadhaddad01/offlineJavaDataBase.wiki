@@ -1,4 +1,4 @@
-The following tests were made using the last commit #49.
+The following tests were made using the last commit #50.
 
 ```
 //Test with PASS.txt removed in ../data/
