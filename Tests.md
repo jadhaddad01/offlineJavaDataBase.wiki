@@ -1,6 +1,6 @@
-# The following tests were made using the last commit #51.
+__The following tests were made using the last commit #51.
 
-## Test with PASS.txt removed in ../data/
+### Test with PASS.txt removed in ../data/
 ```
 [jad@jad src] $ java Main 
 2020/07/14 21:31:16 EDT
@@ -51,7 +51,7 @@ Have a good day, Chef.
 2020/07/14 21:31:31 EDT
 ```
 
-## Test with DATA.txt removed in ../data/
+### Test with DATA.txt removed in ../data/
 ```
 [jad@jad src] $ java Main 
 2020/07/14 21:32:31 EDT
@@ -103,7 +103,7 @@ Have a good day, Chef.
 [jad@jad src] $ 
 ```
 
-## Test with DATA.txt and DATABACKUP.txt removed in ../data/
+### Test with DATA.txt and DATABACKUP.txt removed in ../data/
 ```
 [jad@jad src] $ java Main 
 2020/07/14 21:33:49 EDT
@@ -153,7 +153,7 @@ Have a good day, Chef.
 2020/07/14 21:34:00 EDT
 ```
 
-## Testing with invalid inputs (wrong passcode / String as numbers / etc)
+### Testing with invalid inputs (wrong passcode / String as numbers / etc)
 ```
 [jad@jad src] $ java Main 
 2020/07/14 21:35:14 EDT
@@ -414,7 +414,7 @@ Have a good day, Chef.
 [jad@jad src] $ 
 ```
 
-## Creating 3 people and searching to find only 2 then printing to a custom file
+### Creating 3 people and searching to find only 2 then printing to a custom file
 ```
 [jad@jad src] $ java Main 
 2020/07/14 21:38:48 EDT
@@ -566,7 +566,7 @@ Have a good day, Chef.
 [jad@jad src] $ 
 ```
 
-## Trying to input menu and exit in random inputs
+### Trying to input menu and exit in random inputs
 ```
 [jad@jad src] $ java Main 
 2020/07/14 21:40:32 EDT
